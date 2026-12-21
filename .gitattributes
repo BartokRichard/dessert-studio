@@ -1,0 +1,4 @@
+* text=auto
+site/vendor/** linguist-vendored
+site/assets/leaflet* linguist-vendored
+src/lib/*.json linguist-generated

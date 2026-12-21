@@ -1,0 +1,14 @@
+{
+  "name": "dessert-studio",
+  "version": "1.0.0",
+  "description": "Design a layered cake and preview a custom order in the browser.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node scripts/check.mjs"
+  }
+}
