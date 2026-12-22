@@ -1,3 +1,5 @@
+<a href="https://codenest-studio.pages.dev/?demo=dessert"><img src="cover.svg" width="100%" alt="Desszertműhely – open the browser demo"></a>
+
 # Desszertműhely
 
 Design a layered cake and preview a custom order in the browser.
